@@ -2,13 +2,13 @@
 
 <p align="center"><img src="docs/icon.png" alt="Just Slice pomegranate mascot" width="240"></p>
 
-Tôi chán lúc làm việc, thế là tiện tay cook ra cái game này.  
+Ngồi làm chán quá, thế là tiện tay dùng AI cook ra cái game này.  
 I got bored at work, so I ended up cooking this little game.
 
 Nhìn cái tên chắc mọi người cũng biết đây là cái gì rồi.  
 You can probably tell what this game is just from the name.
 
-Một game chém hoa quả miễn phí, chạy ngay trên màn hình Windows, với một chút anime, nhạc Fever và quá nhiều sầu riêng.  
+Game Chém hoa quả tuổi thơ, chạy kiểu overlay trên màn hình, với một chút anime, nhạc Fever và sầu riêng!  
 A free fruit-slicing game that lives on your Windows desktop, with a little anime energy, Fever beats, and far too many durians.
 
 ## Tải game / Download
@@ -73,5 +73,4 @@ Third-party audio recordings are CC0 1.0 and documented in [ASSETS.md](native/AS
 
 ## Tác giả / Creator
 
-Được làm bởi **Kjndst** - với chút tình yêu từ **Linh Lan Bang**.  
 Made by **Kjndst** - with love from **Linh Lan Bang**.
