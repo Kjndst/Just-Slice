@@ -1,0 +1,50 @@
+[
+  {
+    "path": "dragon-parts.png",
+    "dimensions": [
+      1024,
+      256
+    ],
+    "pivot": "center, 100x100 logical",
+    "source": "original Kiếm Hoa atlas / original offline derived art",
+    "license": "project original; local playtest",
+    "sha256": "642cdd15a07c2c67382c8f2f463d67b165c24236e68d97c67f3cf97377704cb4",
+    "technical_checks_passed": true
+  },
+  {
+    "path": "durian-plates.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "pivot": "center, 100x100 logical",
+    "source": "original Kiếm Hoa atlas / original offline derived art",
+    "license": "project original; local playtest",
+    "sha256": "011ce5cc51f9758b66b4708836567e58fff18a547049ce03ce04bff3a3d0de17",
+    "technical_checks_passed": true
+  },
+  {
+    "path": "pom-motion.png",
+    "dimensions": [
+      1536,
+      1152
+    ],
+    "pivot": "center, 100x100 logical",
+    "source": "original Kiếm Hoa atlas / original offline derived art",
+    "license": "project original; local playtest",
+    "sha256": "3cd7dcd4b105025ee0bd3fb54a81734858ad58e3fbb8865c5e123bda824f30e6",
+    "technical_checks_passed": true
+  },
+  {
+    "path": "fever-aura.png",
+    "dimensions": [
+      384,
+      192
+    ],
+    "pivot": "center, 100x100 logical",
+    "source": "original Kiếm Hoa atlas / original offline derived art",
+    "license": "project original; local playtest",
+    "sha256": "609132684a01517d94d6422ac799afabf17854d03f267617ed7cab823c5e2b7d",
+    "technical_checks_passed": true
+  }
+]

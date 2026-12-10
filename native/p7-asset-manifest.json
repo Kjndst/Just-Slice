@@ -1,0 +1,39 @@
+{
+  "fps": 30,
+  "assets": [
+    {
+      "name": "pom-expressions.png",
+      "frames": 40,
+      "cell": 192,
+      "stride": 196,
+      "cols": 8,
+      "sha256": "b8bfde6ab259e63eb4b5ff235bc6f018857a2c239499c17adc177e765ad21bd7"
+    },
+    {
+      "name": "coconut-parts.png",
+      "frames": 3,
+      "cell": 256,
+      "stride": 260,
+      "cols": 3,
+      "sha256": "7dd6b17b2e15a333fb4d54210671b62fbad6b2c0edd3767ffb332c386fc7d268"
+    },
+    {
+      "name": "fever-aura.png",
+      "frames": 32,
+      "cell": 128,
+      "stride": 132,
+      "cols": 8,
+      "sha256": "4a5439b20294aea55860ffb474b2410ef08d3ba5c635dfcbb280e9ab6135efa0"
+    },
+    {
+      "name": "hero-fx.png",
+      "frames": 120,
+      "cell": 96,
+      "stride": 100,
+      "cols": 8,
+      "sha256": "c86bf6228ac3afbac4d2d3fe49cd06440525ca32e82659513a7f5749a347c08a"
+    }
+  ],
+  "face_status": "local original-art fallback; replace with qualified ImageGen import",
+  "source": "original project assets and offline authored frame sprites"
+}

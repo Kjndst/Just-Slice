@@ -1,0 +1,178 @@
+{
+  "source": "Owner-supplied ImageGen reference PNGs, original fruit art, exact RGBA-run SVG paths and controlled vector transforms",
+  "fps": 30,
+  "pivot": [
+    50,
+    50
+  ],
+  "assets": [
+    {
+      "file": "pom-expressions.png",
+      "frames": 40,
+      "cell": 192,
+      "columns": 8,
+      "padding": 2,
+      "sha256": "48c94fc2d7425e7765ca688f49b4d5e5dc0313a79e78b6574b4d890745043ec2"
+    },
+    {
+      "file": "durian-plates.png",
+      "frames": 8,
+      "cell": 256,
+      "columns": 4,
+      "padding": 0,
+      "sha256": "f30f127539511defec4dc872478336023055228cd43444f4172ab322c8329af4"
+    },
+    {
+      "file": "fruit.png",
+      "frames": 9,
+      "cell": 418,
+      "columns": 3,
+      "padding": 0,
+      "sha256": "2abfc39f0a3ceced16b36f99809778de70aeaba10854cfc2dc59110fc5baf65a"
+    },
+    {
+      "file": "coconut-parts.png",
+      "frames": 3,
+      "cell": 256,
+      "columns": 3,
+      "padding": 2,
+      "sha256": "e585856c307bb8d3ffe8a8bc1e3cb1ad4f3d0dc01f8a54a2f8cf3dc0ff67c0c6"
+    },
+    {
+      "file": "fever-aura.png",
+      "frames": 32,
+      "cell": 128,
+      "columns": 8,
+      "padding": 2,
+      "sha256": "ea9137cdcc6408ceed13450f1838ec9623cfe4e79fb8122a59cdce519326a392"
+    },
+    {
+      "file": "hero-fx.png",
+      "frames": 120,
+      "cell": 96,
+      "columns": 8,
+      "padding": 2,
+      "sha256": "2f3e3785e95a0cddc85c19c5c51e659eb5c85f1de78792d1912921030a4e7d44"
+    }
+  ],
+  "svg_count": 249,
+  "references": [
+    {
+      "id": 0,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_07_04 AM-5.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "427e9cea4e702b61abdbf57fe94c2feed4e822c828bf9ee9c3a51a19dfd51477"
+    },
+    {
+      "id": 1,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_07_01 AM-4.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "e0ff11996f0c138a06ec3d70b2279943b0db278d8069f5b888acf565f9123d48"
+    },
+    {
+      "id": 3,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_53 AM-2.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "af58f87d686b7afa7887218cb61b315fdbb76378a70f6b80d876ce51e746dbd0"
+    },
+    {
+      "id": 4,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_49 AM-1.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "sha256": "21b9dea2a029babfe26c4d9c76f5758d272f217c258d7c18103326bbd9c54c2c"
+    },
+    {
+      "id": 6,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_25 AM-4.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "sha256": "2b3663615439b86c5932ba4c92b00762127deaad0e6993ee1befbc9715502e1f"
+    },
+    {
+      "id": 7,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_22 AM-3.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "e195cc22458a33bce7fea46c3587abd5de68e4ed9b925a4e67347edad4063179"
+    },
+    {
+      "id": 8,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_17 AM-2.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "29d8eafd9b0e88a875bc01b6f267201a3af9e7cac54e6d2debdc74d7e2a078bf"
+    },
+    {
+      "id": 9,
+      "path": "C:\\Users\\Kjndst\\Downloads\\ChatGPT Image Dec 10, 2026, 07_06_13 AM-1.png",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "1dcd8c11b652fbbce89780c5605eca52e384eeebd4fcf5cf14db079d0f73465c"
+    },
+    {
+      "id": 11,
+      "path": "C:\\Users\\Kjndst\\Downloads\\Pomegranate Mascot Expression Sprite Sheets.png",
+      "size": [
+        1586,
+        992
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "eb0b3224ba5b0b1aa8e6fab2e73f5bdc7dd726ca120d1538b088316cb93591df"
+    }
+  ]
+}

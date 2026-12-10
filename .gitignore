@@ -1,0 +1,8 @@
+dist/
+.work/
+__pycache__/
+*.pyc
+kiem_hoa_state.json
+native/*.obj
+native/*.res
+native/*.pdb

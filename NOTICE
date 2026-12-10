@@ -1,0 +1,33 @@
+Just Slice
+Copyright 2026 Kjndst
+
+The original Just Slice source code, documentation, game art and icon authored
+or supplied with publication rights by the project owner are distributed
+under Apache License, Version 2.0.
+
+The game uses third-party recordings and samples released under CC0 1.0.
+These are not claimed as exclusively authored by Just Slice and retain
+their original public-domain dedications.
+
+Third-party audio contributors whose work was used or processed:
+- artisticdude: Swishes Sound Pack
+- EZduzziteh: Squish Sounds Effects
+- Till Behrend / TinyWorlds: glass breaking, pumpkin slicing and peel
+- wobbleboxx: Level Up / Power Up / Coin Get
+- qubodup / Iwan Gabovitch: bamboo swishes and dry-leaf rustles
+- Luckius: paper tearing
+- CYBERDEViL: machete vs. spatula
+- AntumDeluge: apple bite
+- Vrymaa: fruit slicing
+- rubberduck: water, splash and slime effects
+- Joth: UI confirmation sounds
+
+Source URLs, license notes and source-file hashes where available are recorded
+in native/ASSETS.md. The CC0 legalcode is available at:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The owner supplied the LCD/crack visual assets and the Just Slice pomegranate
+mascot image. They are included under the project's Apache 2.0 distribution.
+
+Windows, Direct3D, Direct2D, DirectComposition, DirectWrite and XAudio2 are
+Microsoft technologies and are not included under the Just Slice license.

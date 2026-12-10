@@ -1,0 +1,14 @@
+name: Windows build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and check game logic
+        shell: pwsh
+        run: .\build.ps1 -Test

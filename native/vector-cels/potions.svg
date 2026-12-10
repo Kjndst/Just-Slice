@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#b2efff"/><stop offset="1" stop-color="#26789d"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f2d5ff"/><stop offset="1" stop-color="#683499"/></linearGradient><clipPath id="b"><path d="M36 24H64V42Q64 48 78 61Q90 72 84 85Q78 94 50 94Q22 94 16 85Q10 72 22 61Q36 48 36 42Z"/></clipPath></defs>
+<g>
+<path d="M36 24H64V42Q64 48 78 61Q90 72 84 85Q78 94 50 94Q22 94 16 85Q10 72 22 61Q36 48 36 42Z" fill="url(#g)" stroke="#244f6a" stroke-width="3.1" stroke-linejoin="round"/>
+<g><path d="M17 69Q32 61 48 68T83 68Q87 76 82 83Q75 91 50 91Q25 91 18 83Q13 76 17 69Z" fill="#22bed3"/><path d="M17 69Q32 61 48 68T83 68" fill="none" stroke="#9ef7ff" stroke-width="2.2"/><path d="M24 82Q50 94 76 81" fill="none" stroke="#1488a8" stroke-width="4.2"/><circle cx="33" cy="74" r="2" fill="#c8ffff"/><circle cx="68" cy="83" r="2.8" fill="#a9ffff"/></g>
+<path d="M39 34H61" stroke="#d2f7ff" stroke-width="2"/><path d="M34 24L32 13Q50 9 68 13L66 24Z" fill="#c79c58" stroke="#684a30" stroke-width="2.5"/><path d="M32 22H68V31H32Z" fill="#efd7a0" stroke="#70593b" stroke-width="2"/>
+<path d="M34 50Q18 67 24 78" stroke="#f5ffff" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M43 60H57L50 71L57 82H43L50 71Z" fill="#f0ffff" stroke="#2a7996" stroke-width="1.3" stroke-linejoin="round"/>
+</g><g transform="translate(100 0)">
+<path d="M36 24H64V42Q64 48 78 61Q90 72 84 85Q78 94 50 94Q22 94 16 85Q10 72 22 61Q36 48 36 42Z" fill="url(#p)" stroke="#4b285c" stroke-width="3.1" stroke-linejoin="round"/>
+<g><path d="M17 69Q32 61 48 68T83 68Q87 76 82 83Q75 91 50 91Q25 91 18 83Q13 76 17 69Z" fill="#a652d2"/><path d="M17 69Q32 61 48 68T83 68" fill="none" stroke="#f1c4ff" stroke-width="2.2"/><path d="M24 82Q50 94 76 81" fill="none" stroke="#71329e" stroke-width="4.2"/><circle cx="31" cy="76" r="2.6" fill="#ffd3ff"/><circle cx="70" cy="79" r="2.8" fill="#edb3ff"/></g>
+<path d="M39 34H61" stroke="#f8e9ff" stroke-width="2"/><path d="M34 24L32 13Q50 9 68 13L66 24Z" fill="#a98cba" stroke="#4e375e" stroke-width="2.5"/><path d="M32 22H68V31H32Z" fill="#dcc8ec" stroke="#654975" stroke-width="2"/>
+<path d="M34 50Q18 67 24 78" stroke="#fff0ff" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M55 54L39 72H50L45 88L64 67H53Z" fill="#fff1b6" stroke="#81459d" stroke-width="1.3" stroke-linejoin="round"/>
+</g></svg>

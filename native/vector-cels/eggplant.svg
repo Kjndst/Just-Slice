@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<!-- Vector adaptation of the approved generated fruit silhouette. -->
+<defs>
+<linearGradient id="body" x1="0.12" y1="0" x2=".82" y2="1"><stop stop-color="#9c0fa9"/><stop offset=".38" stop-color="#84019d"/><stop offset=".72" stop-color="#620084"/><stop offset="1" stop-color="#410051"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2=".85" y2=".8"><stop stop-color="#ec75ee"/><stop offset="1" stop-color="#b22bc1"/></linearGradient>
+<linearGradient id="leaf" x1=".15" y1=".1" x2=".85" y2=".9"><stop stop-color="#b8ef24"/><stop offset=".55" stop-color="#78ba00"/><stop offset="1" stop-color="#316800"/></linearGradient>
+<linearGradient id="stem" x1="0" y1="0" x2=".8" y2=".9"><stop stop-color="#8fce16"/><stop offset=".6" stop-color="#4e9606"/><stop offset="1" stop-color="#1d5700"/></linearGradient>
+</defs>
+<path d="M28 67 C29 85 43 116 64 148 C85 174 108 190 135 191 C161 192 181 173 181 150 C181 122 159 106 136 96 C112 86 100 77 81 53 L69 49 L47 49Z" fill="url(#body)" stroke="#350044" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M30 77 C45 124 86 168 119 181 C144 191 165 181 176 163 C166 179 144 174 122 162 C79 144 47 110 30 77Z" fill="#37034b" opacity=".92"/>
+<path d="M45 77 C61 112 96 143 123 157 C147 170 172 166 176 149 C173 127 156 110 137 102 C107 90 89 72 76 59 L62 57Z" fill="#a10cae" opacity=".48"/>
+<path d="M86 77 C90 73 100 86 112 94 C127 104 145 109 154 118 C165 130 151 135 133 128 C114 122 93 102 86 85 Q83 79 86 77Z" fill="url(#gloss)" opacity=".93"/>
+<path d="M91 81 C103 92 115 100 132 109 C115 105 101 95 91 81Z" fill="#ffe0ff" opacity=".82"/>
+<ellipse cx="80" cy="65" rx="3.5" ry="7" transform="rotate(-36 80 65)" fill="#ec79ec"/>
+<ellipse cx="154" cy="122" rx="2.9" ry="4.3" transform="rotate(-30 154 122)" fill="#fff3ff"/>
+<path d="M117 123 Q133 139 146 140 Q130 132 117 123Z" fill="#c94ad6" opacity=".7"/>
+<path d="M44 37 Q51 26 63 31 C72 34 77 44 85 46 Q78 54 67 52 L70 70 Q56 67 48 64 Q42 75 41 83 Q31 79 27 69 L21 79 Q12 64 20 53 L32 43Z" fill="url(#leaf)" stroke="#214d00" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M47 37 Q59 28 71 39 Q67 37 57 39 Q73 43 79 48 Q67 53 56 45 Q65 54 67 67 Q52 60 47 51 Q43 65 40 78 Q30 70 33 57 Q22 65 21 73 Q18 60 27 50 Q35 44 47 37Z" fill="#a8e123"/>
+<path d="M35 46 C30 40 23 31 19 23 C15 14 30 7 36 12 Q38 25 45 34 Q49 41 42 46Z" fill="url(#stem)" stroke="#214c03" stroke-width="2.3"/>
+<ellipse cx="27.3" cy="17.8" rx="9" ry="4.3" transform="rotate(-33 27.3 17.8)" fill="#d4ff61"/>
+<ellipse cx="27.3" cy="17.8" rx="5.2" ry="2" transform="rotate(-33 27.3 17.8)" fill="#f5ffd9"/>
+<path d="M33 24 Q33 31 40 38" fill="none" stroke="#c4ef6d" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M54 34 Q62 32 66 35" fill="none" stroke="#f6ffd5" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M27 52 Q22 56 21 61" fill="none" stroke="#efffb8" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
